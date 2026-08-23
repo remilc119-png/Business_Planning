@@ -1,0 +1,1 @@
+![[aws_multi_account_architecture_diagram_v2.jpg]]
