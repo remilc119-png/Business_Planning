@@ -6,11 +6,13 @@ AGI Agents
 
 Voice Sales Pitch
 
-Lead Penatration
+Lead Penetration
 
 Data Entry
 
 Skill MD for cleaning up AI responses in emails
+
+Mobile apps should be able to get to meaningful data when on the road or with a client
 
 Sound recognition AI
 
@@ -22,4 +24,9 @@ Free lancers / upworks - Sites for work
 Leverage Experience 
 
 Virtual Coaching
+
+Need  to instructs businesses how to Maximize token usage
+
+Need a business software like Manage.io
+
 

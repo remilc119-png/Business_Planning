@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "General Services/Target Businesses.md",
+                "file": "Cat Foster Social UI/Brain Dump.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Target Businesses"
+              "title": "Brain Dump"
             }
           }
         ]
@@ -190,35 +190,43 @@
   },
   "active": "979b737e57bd3689",
   "lastOpenFiles": [
+    "General Services/Marketing/Marketing Ideas.md",
+    "General Services/Marketing/Selling Points or Phrases.md",
     "Cat Foster Social UI/Brain Dump.md",
+    "Cat Foster Social UI/Kitten Kampus/Brain Dump.md",
     "General Services/Brain Dump.md",
-    "Home Base/Current Assets/AI Assets.md",
-    "Cat Foster Social UI/Business Model.md",
-    "General Services/Digital Products.md",
-    "Cat Foster Social UI/Domain.md",
-    "Images/aws_multi_account_architecture_diagram_v2.jpg",
+    "Home Base/Current Assets/Hardware.md",
+    "General Services/Domain.md",
     "Infastructure Technology/AWS and Domain Costs.md",
+    "Home Base/Current Assets/AI Assets.md",
+    "Cat Foster Social UI/Emails.md",
+    "Cat Foster Social UI/Domain.md",
+    "Cat Foster Social UI/Kitten Kampus",
+    "Cat Foster Social UI/Business Model.md",
+    "Cat Foster Social UI/Business Plan.md",
+    "Cat Foster Social UI/Social Media/Youtube.md",
+    "Cat Foster Social UI/Social Media/Instagram.md",
+    "Cat Foster Social UI/Emails",
+    "Cat Foster Social UI/Social Media/X.md",
+    "Cat Foster Social UI/Social Media/TikTok.md",
+    "Cat Foster Social UI/Social Media/Facebook.md",
+    "Images/aws_multi_account_architecture_diagram_v2.jpg",
     "Infastructure Technology/AWS Multi-Account Architecture  Picture.md",
+    "General Services/Target Businesses.md",
+    "General Services/Digital Products.md",
     "Home Base/Current Assets",
     "General Services/Revenue Costs Expenses",
     "Cat Foster Social UI/Revenues Costs Expenses",
     "Home Base/Team",
     "Home Base",
-    "General Services/Marketing/Selling Points or Phrases.md",
-    "General Services/Marketing/Marketing Ideas.md",
     "General Services/Marketing",
     "Infastructure Technology/AWS Multi-Account Architecture Diagram.md",
     "aws_multi_account_architecture_diagram.jpg",
     "Images",
     "aws-and-domain-cost-breakdown.xlsx",
-    "General Services/Domain.md",
     "Social Media.md",
-    "Cat Foster Social UI/Social Media",
-    "Cat Foster Social UI/Business Plan.md",
-    "General Services/Target Businesses.md",
     "General Services/Welcome.md",
     "General Services/Business Model.md",
-    "General Services/Business Plan.md",
-    "Infastructure Technology"
+    "General Services/Business Plan.md"
   ]
 }
