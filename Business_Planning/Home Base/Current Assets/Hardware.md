@@ -1,0 +1,3 @@
+- ring light for lives or educational video
+- Nanny Cam
+- 

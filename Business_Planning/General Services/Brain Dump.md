@@ -29,4 +29,7 @@ Need  to instructs businesses how to Maximize token usage
 
 Need a business software like Manage.io
 
+create critic agents
+
+
 
