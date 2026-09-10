@@ -31,5 +31,7 @@ Need a business software like Manage.io
 
 create critic agents
 
+Gemini Notebook
+
 
 

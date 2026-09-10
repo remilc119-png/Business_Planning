@@ -1,0 +1,1 @@
+Search for local companies that do not have any web or social media presence.

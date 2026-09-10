@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cat Foster Social UI/Business Model.md",
+                "file": "Cat Foster Social UI/Animation Videos/Brain Dump.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Business Model"
+              "title": "Brain Dump"
             }
           }
         ]
@@ -191,32 +191,34 @@
   "active": "979b737e57bd3689",
   "lastOpenFiles": [
     "Cat Foster Social UI/Development notes.md",
+    "Cat Foster Social UI/Animation Videos/Brain Dump.md",
+    "Cat Foster Social UI/Animation Videos",
+    "Cat Foster Social UI/Kitten Kampus/Brain Dump.md",
+    "Cat Foster Social UI/Social Media/X.md",
+    "Cat Foster Social UI/Social Media/Youtube.md",
+    "Cat Foster Social UI/Social Media/TikTok.md",
+    "Cat Foster Social UI/Social Media/Instagram.md",
+    "Cat Foster Social UI/Social Media/Facebook.md",
+    "General Services/Marketing/Marketing Ideas.md",
+    "General Services/Marketing/Selling Points or Phrases.md",
+    "General Services/Target Businesses.md",
+    "General Services/AI Agents/Ideas.md",
+    "Home Base/Current Assets/AI Assets.md",
+    "General Services/AI Agents",
+    "General Services/Brain Dump.md",
+    "Cat Foster Social UI/Business Model.md",
     "Cat Foster Social UI/Google Workspace.md",
     "Cat Foster Social UI/Emails.md",
     "Home Base/Current Assets/Hardware.md",
-    "General Services/Brain Dump.md",
     "Cat Foster Social UI/Startup content.md",
-    "Cat Foster Social UI/Kitten Kampus/Brain Dump.md",
     "Cat Foster Social UI/Marketing/Selling Points, Phrases, Tag Lines.md",
-    "General Services/Marketing/Marketing Ideas.md",
     "Cat Foster Social UI/Marketing",
-    "General Services/Marketing/Selling Points or Phrases.md",
     "Cat Foster Social UI/Brain Dump.md",
-    "Cat Foster Social UI/Business Model.md",
     "Cat Foster Social UI/Revenues Costs Expenses/Expenses.md",
     "Cat Foster Social UI/Business Plan.md",
     "General Services/Business Plan.md",
     "General Services/Business Model.md",
-    "Cat Foster Social UI/Social Media/X.md",
-    "Cat Foster Social UI/Social Media/Youtube.md",
-    "Cat Foster Social UI/Social Media/Facebook.md",
-    "Cat Foster Social UI/Social Media/Instagram.md",
-    "Cat Foster Social UI/Social Media/TikTok.md",
     "Home Base/Brain Dump.md",
-    "General Services/Domain.md",
-    "Infastructure Technology/AWS and Domain Costs.md",
-    "Home Base/Current Assets/AI Assets.md",
-    "Cat Foster Social UI/Domain.md",
     "Cat Foster Social UI/Kitten Kampus",
     "Cat Foster Social UI/Emails",
     "Images/aws_multi_account_architecture_diagram_v2.jpg",
@@ -225,8 +227,6 @@
     "Cat Foster Social UI/Revenues Costs Expenses",
     "Home Base/Team",
     "Home Base",
-    "General Services/Marketing",
-    "aws_multi_account_architecture_diagram.jpg",
-    "Images"
+    "aws_multi_account_architecture_diagram.jpg"
   ]
 }
