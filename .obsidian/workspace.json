@@ -11,14 +11,17 @@
             "id": "83466be0e56f6d40",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Business_Planning/Home Base/Brain Dump.md",
-                "mode": "source",
-                "source": false
+                "file": "Business_Planning/Cat Foster Social UI/KittenKottage.canvas",
+                "viewState": {
+                  "x": 97.5,
+                  "y": -10,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Brain Dump"
+              "icon": "lucide-layout-dashboard",
+              "title": "KittenKottage"
             }
           }
         ]
@@ -190,8 +193,10 @@
   },
   "active": "83466be0e56f6d40",
   "lastOpenFiles": [
-    "Business_Planning/Cat Foster Social UI/Business Model.md",
+    "Business_Planning/Cat Foster Social UI/Animation Videos/Brain Dump.md",
+    "Business_Planning/Cat Foster Social UI/KittenKottage.canvas",
     "Business_Planning/Home Base/Brain Dump.md",
+    "Business_Planning/Cat Foster Social UI/Business Model.md",
     "Business_Planning/Cat Foster Social UI/Business Plan.md",
     "README.md",
     "Business_Planning/Cat Foster Social UI/Domain.md",

@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{"id":"5c538afce4ee0755","type":"text","text":"Live Stream of the Kitten Room (Kottage)","x":-420,"y":-340,"width":250,"height":60},
+		{"id":"2eea01e641805d35","type":"text","text":"KttenKottage.com","x":-200,"y":-80,"width":250,"height":60,"color":"6"},
+		{"id":"8e8157e0ab4b4605","x":200,"y":200,"width":250,"height":60,"type":"text","text":"PodCasts"},
+		{"id":"68593bce70c08cc9","x":-545,"y":170,"width":250,"height":60,"type":"text","text":"Photos"},
+		{"id":"b45a6330903722a4","x":-600,"y":-80,"width":250,"height":60,"type":"text","text":"Videos"},
+		{"id":"ab10b173b282283e","x":200,"y":-310,"width":250,"height":60,"type":"text","text":"Merchandise"},
+		{"id":"5cab6f3b6c371f5b","x":420,"y":-80,"width":250,"height":60,"color":"1","type":"text","text":"Other Social Media"},
+		{"id":"659bce3a7556b117","x":200,"y":-440,"width":250,"height":60,"type":"text","text":"Personalized Items"},
+		{"id":"adbe2848182b09c5","x":420,"y":80,"width":250,"height":60,"color":"2","type":"text","text":"Furever Homes Affliation"},
+		{"id":"46583ceb2b70d7fe","x":-420,"y":360,"width":250,"height":60,"color":"4","type":"text","text":"Oreintation"},
+		{"id":"5e50499b61e1d867","x":-140,"y":360,"width":250,"height":60,"color":"4","type":"text","text":"Frat Life"},
+		{"id":"de51daf48ecaaaab","x":140,"y":360,"width":250,"height":60,"color":"4","type":"text","text":"Graduation (Adoption)"},
+		{"id":"962121e48ce1bd4c","x":-200,"y":230,"width":250,"height":60,"color":"4","type":"text","text":"Kitten Kampus"},
+		{"id":"854a825cdf32f1c7","x":-600,"y":-220,"width":250,"height":60,"type":"text","text":"Vactioners"},
+		{"id":"62e04a2adf11a348","x":545,"y":-370,"width":250,"height":60,"type":"text","text":"User Signup"},
+		{"id":"b270ac9677250888","x":580,"y":-190,"width":250,"height":60,"type":"text","text":"User Photos"}
+	],
+	"edges":[
+		{"id":"f502376c8c04dec6","fromNode":"2eea01e641805d35","fromSide":"top","toNode":"5c538afce4ee0755","toSide":"bottom"},
+		{"id":"9435ff3a34664459","fromNode":"2eea01e641805d35","fromSide":"bottom","toNode":"8e8157e0ab4b4605","toSide":"top"},
+		{"id":"679595d77e46be44","fromNode":"2eea01e641805d35","fromSide":"bottom","toNode":"68593bce70c08cc9","toSide":"top"},
+		{"id":"760a846cae365529","fromNode":"2eea01e641805d35","fromSide":"left","toNode":"b45a6330903722a4","toSide":"right"},
+		{"id":"b81f8af3924ff97d","fromNode":"2eea01e641805d35","fromSide":"top","toNode":"ab10b173b282283e","toSide":"bottom"},
+		{"id":"a04b8d5c59286d89","fromNode":"2eea01e641805d35","fromSide":"right","toNode":"5cab6f3b6c371f5b","toSide":"left"},
+		{"id":"e1629b14bc22ddda","fromNode":"2eea01e641805d35","fromSide":"bottom","toNode":"962121e48ce1bd4c","toSide":"top"},
+		{"id":"21092ec83d9b608f","fromNode":"ab10b173b282283e","fromSide":"top","toNode":"659bce3a7556b117","toSide":"bottom"},
+		{"id":"ea5d95d2482d02b7","fromNode":"2eea01e641805d35","fromSide":"right","toNode":"adbe2848182b09c5","toSide":"left"},
+		{"id":"867b30946fae224f","fromNode":"962121e48ce1bd4c","fromSide":"bottom","toNode":"46583ceb2b70d7fe","toSide":"top"},
+		{"id":"6adeec2f570de035","fromNode":"962121e48ce1bd4c","fromSide":"bottom","toNode":"5e50499b61e1d867","toSide":"top"},
+		{"id":"6072a31cc0ef8da3","fromNode":"962121e48ce1bd4c","fromSide":"bottom","toNode":"de51daf48ecaaaab","toSide":"top"},
+		{"id":"2202ffa4bab2f1b5","fromNode":"2eea01e641805d35","fromSide":"left","toNode":"854a825cdf32f1c7","toSide":"right"},
+		{"id":"a08684d0ca78a01c","fromNode":"2eea01e641805d35","fromSide":"top","toNode":"62e04a2adf11a348","toSide":"bottom"},
+		{"id":"03baf512889a11f1","fromNode":"62e04a2adf11a348","fromSide":"bottom","toNode":"b270ac9677250888","toSide":"top"},
+		{"id":"36f174e65034fecc","fromNode":"62e04a2adf11a348","fromSide":"left","toNode":"659bce3a7556b117","toSide":"right"}
+	]
+}
